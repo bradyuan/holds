@@ -1,0 +1,1 @@
+{"permissions":{"allow":["Bash(npm run test:*)","Bash(git diff *)","Bash(python3 *)"],"deny":["Bash(rm *)","Read(./.env)","Bash(sudo *)"]}}
